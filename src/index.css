@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* fondo general */
+body {
+  background: linear-gradient(to right, #496fb1, #0f172a);
+  margin: 0;
+  font-family: sans-serif;
+}
